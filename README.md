@@ -1,10 +1,5 @@
 # The Economic Impact of Entertainment
 
-Website on measuring the economic impact of conferences, sport and tourism policy.
-
-- `index.html`: home (English)
-- `conferences.html`: the 30th IIOA Conference in Santiago, Chile (English)
-- `sport.html`: tennis in Chile (English)
-- `presalta.html`: proposal to evaluate PreSalta, Salta, Argentina (Spanish)
+Website on measuring the economic impact of conferences and sport: https://nicogarrido.github.io/eeimpact/
 
 Plain HTML and CSS, with no build step. Published with GitHub Pages.

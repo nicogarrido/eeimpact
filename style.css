@@ -22,7 +22,7 @@ ul,ol{padding-left:1.25em;margin:0 0 14px}li{margin-bottom:7px}
 .lead{font-size:clamp(18px,2vw,21px);line-height:1.45}
 .note{color:var(--soft);font-size:14.5px}
 .intro{padding-bottom:28px}
-.panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
 .panel{display:flex;flex-direction:column;color:#fff;text-decoration:none}
 .panel svg{display:block;width:100%;height:clamp(200px,31vw,400px)}
 .panel div{padding:20px max(20px,2.4vw) 28px;flex:1}
